@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Scrapbook ✨</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Kalam:wght@300;400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <!-- Link to External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading">
+    <div class="l-floats">
+      <span class="lf">🌸</span><span class="lf">⭐</span>
+      <span class="lf">🌈</span><span class="lf">🍃</span>
+      <span class="lf">🦋</span><span class="lf">🌺</span>
+      <span class="lf">✨</span><span class="lf">🎀</span>
+    </div>
+    <div class="lb">
+      <div class="lb-spine"></div>
+      <div class="lb-page l"></div>
+      <div class="lb-page r"></div>
+    </div>
+    <div class="l-title">Maryam's Scrapbook ✨</div>
+    <div class="l-sub">✦ her life · her moments · her story ✦</div>
+    <div class="l-progress"><div class="l-bar"></div></div>
+  </div>
+
+  <!-- SCRAPBOOK CONTENT -->
+  <div id="scrapbook">
+
+    <div class="nav-dots" id="navDots"></div>
+
+    <!-- INTRO PAGE -->
+    <div class="page tex-lined" id="pg-intro" data-page="0">
+      <!-- Ambient Doodles -->
+      <span class="fd" style="top:5%;left:5%;animation-delay:0s;">🌸</span>
+      <span class="fd" style="top:5%;right:6%;animation-delay:.6s;">⭐</span>
+      <span class="fd" style="bottom:10%;left:4%;animation-delay:1s;">🍀</span>
+      <span class="fd" style="bottom:10%;right:5%;animation-delay:.3s;">🎀</span>
+      <span class="fd" style="top:45%;left:2%;font-size:1.3rem;animation-delay:.8s;">💫</span>
+      <span class="fd" style="top:30%;right:2%;font-size:1.3rem;animation-delay:1.4s;">🌼</span>
+
+      <svg class="sq" style="top:9%;left:14%;width:84px;" viewBox="0 0 80 20"><path d="M0,10 Q20,0 40,10 Q60,20 80,10" fill="none" stroke="#E8A598" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <svg class="sq" style="bottom:14%;right:14%;width:84px;transform:rotate(12deg)" viewBox="0 0 80 20"><path d="M0,10 Q20,0 40,10 Q60,20 80,10" fill="none" stroke="#8FAF7E" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <svg class="sq" style="top:58%;left:7%;width:52px;" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="none" stroke="#7BA7BC" stroke-width="2" stroke-dasharray="4 3"/></svg>
+      <svg class="sq" style="top:24%;right:11%;width:42px;" viewBox="0 0 40 40"><polygon points="20,2 24,14 38,14 27,22 31,36 20,28 9,36 13,22 2,14 16,14" fill="none" stroke="#F5D76E" stroke-width="2"/></svg>
+
+      <div class="wt wt-rose"   style="top:0;left:60px;width:130px;transform:rotate(-1deg);"></div>
+      <div class="wt wt-sage"   style="top:0;right:110px;width:100px;transform:rotate(1.5deg);"></div>
+      <div class="wt wt-lav"    style="bottom:0;left:90px;width:120px;transform:rotate(.8deg);"></div>
+      <div class="wt wt-yellow" style="bottom:0;right:70px;width:90px;transform:rotate(-.5deg);"></div>
+
+      <!-- Photo Frame -->
+      <div class="intro-photo-wrap reveal">
+        <div class="tape t-tl"></div>
+        <div class="tape t-tr"></div>
+        <div class="tape t-bl"></div>
+        <div class="tape t-br"></div>
+        <div class="intro-photo">
+          <img class="intro-photo-img" src="./intro-photo2.png" alt="Maryam" onload="this.closest('.intro-photo').classList.add('photo-ready');" onerror="this.style.display='none'; this.closest('.intro-photo').classList.add('photo-missing');">
+          <span class="photo-placeholder">Add your photo here!</span>
+        </div>
+        <div class="intro-cap">— the one I always come back to —</div>
+      </div>
+
+      <!-- Text Card -->
+      <div class="intro-card reveal">
+        <h1>Hey, that's Maryam! 👋</h1>
+        <p>This is a little corner of her world — a scrapbook of her own adventures, random thoughts, favourite memories, and all the tiny moments that made her smile. No filter, just Maryam. 🌟</p>
+        <div class="intro-date">✦ written by Talia, for Maryam ✦</div>
+      </div>
+
+      <div class="scroll-hint">scroll down ↓</div>
+      <div class="fold"></div>
+    </div>
+
+    <!-- CHAPTER 01 -->
+    <div class="page" id="pg-1" data-page="1" style="background:linear-gradient(160deg,#fff8ee,#f9ece0);">
+      <span class="fd" style="top:6%;left:7%;animation-delay:0s;">🌺</span>
+      <span class="fd" style="top:6%;right:8%;animation-delay:.7s;">🦋</span>
+      <span class="fd" style="bottom:8%;left:6%;animation-delay:.4s;">🌻</span>
+      <span class="fd" style="bottom:8%;right:7%;animation-delay:1.1s;">💐</span>
+      <span class="fd" style="top:50%;left:2%;font-size:1.2rem;animation-delay:.9s;">✨</span>
+      <span class="fd" style="top:50%;right:2%;font-size:1.2rem;animation-delay:.2s;">🌈</span>
+
+      <svg class="sq" style="top:11%;left:18%;width:64px;transform:rotate(9deg)" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="none" stroke="#E8A598" stroke-width="2" stroke-dasharray="4 3"/></svg>
+      <svg class="sq" style="bottom:17%;right:17%;width:74px;" viewBox="0 0 80 20"><path d="M0,10 Q20,0 40,10 Q60,20 80,10" fill="none" stroke="#B8A9D9" stroke-width="2.5" stroke-linecap="round"/></svg>
+
+      <div class="wt wt-yellow" style="top:0;left:40px;width:140px;transform:rotate(-.5deg);"></div>
+      <div class="wt wt-rose"   style="bottom:0;right:70px;width:110px;transform:rotate(1deg);"></div>
+      <div class="stamp" style="top:65px;right:75px;transform:rotate(15deg);">🌸</div>
+
+      <div class="ph reveal"><span>Chapter 01 ✨</span></div>
+
+      <div class="cards-grid">
+        <!-- Card 1 -->
+        <div class="cs-pair r-n3 reveal">
+          <div class="card">
+            <div class="ribbon">core memory 💛</div>
+            <div class="p-washi" style="background:rgba(245,215,110,.65);"></div>
+            <div class="polaroid">
+              <div class="pimg pimg-1" style="--photo: url('./2.png');">
+                <span class="pimg-emoji">📸</span>
+              </div>
+              <div class="p-label">helmet hair, don't care 🦄</div>
+            </div>
+          </div>
+          <div class="sticky s-yellow r-p2" style="margin-top:30px;">
+            <div class="pin"></div>
+            <p>"Geared up, completely unstoppable, and having the absolute absolute time of her life! 🏍️💨"</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="cs-pair left r-p2 reveal" style="margin-top:40px;">
+          <div class="card">
+            <div class="p-washi" style="background:rgba(161,196,253,.7);"></div>
+            <div class="polaroid">
+              <div class="pimg pimg-2" style="--photo: url('./1.png');">
+                <span class="pimg-emoji">🌊</span>
+              </div>
+              <div class="p-label">people who feel like sunshine ☀️</div>
+            </div>
+          </div>
+          <div class="sticky s-blue r-n3" style="margin-top:20px;">
+            <div class="pin"></div>
+            <p>Just a bunch of favorite people sitting together, sharing stories, and making the best memories. 🌊💙</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="fold"></div>
+    </div>
+
+    <!-- CHAPTER 02 -->
+    <div class="page tex-dot" id="pg-2" data-page="2" style="background-color:#f0f7ff;">
+      <span class="fd" style="top:5%;left:6%;animation-delay:.2s;">🍃</span>
+      <span class="fd" style="top:5%;right:7%;animation-delay:.9s;">🌿</span>
+      <span class="fd" style="bottom:9%;left:5%;animation-delay:.6s;">🎋</span>
+      <span class="fd" style="bottom:9%;right:6%;animation-delay:1.3s;">🌱</span>
+
+      <svg class="sq" style="top:9%;right:19%;width:68px;transform:rotate(-7deg)" viewBox="0 0 80 20"><path d="M0,10 Q20,0 40,10 Q60,20 80,10" fill="none" stroke="#8FAF7E" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <svg class="sq" style="bottom:14%;left:11%;width:56px;" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="none" stroke="#7BA7BC" stroke-width="2" stroke-dasharray="4 3"/></svg>
+
+      <div class="wt wt-sage"  style="top:0;right:60px;width:130px;transform:rotate(1deg);"></div>
+      <div class="wt wt-blue"  style="bottom:0;left:50px;width:110px;"></div>
+      <div class="stamp" style="bottom:75px;left:65px;transform:rotate(10deg);">🌿</div>
+      <div class="stamp" style="top:70px;right:80px;transform:rotate(-12deg);">✨</div>
+
+      <div class="ph reveal"><span>Chapter 02 🌿</span></div>
+
+      <div class="cards-grid">
+        <!-- Card 3 -->
+        <div class="cs-pair r-p2 reveal">
+          <div class="card">
+            <div class="ribbon sage">solo adventures 🍃</div>
+            <div class="p-washi" style="background:rgba(143,175,126,.6);"></div>
+            <div class="polaroid">
+              <div class="pimg pimg-3" style="--photo: url('./4.png');">
+                <span class="pimg-emoji">🌿</span>
+              </div>
+              <div class="p-label">day off 🪞</div>
+            </div>
+          </div>
+          <div class="sticky s-green r-n3" style="margin-top:25px;">
+            <div class="pin"></div>
+            <p>Stepping out in style. No major plans, just exploring the city✨</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="cs-pair left r-n3 reveal" style="margin-top:50px;">
+          <div class="card">
+            <div class="p-washi" style="background:rgba(244,165,122,.6);"></div>
+            <div class="polaroid">
+              <div class="pimg pimg-4" style="--photo: url('./3.png');">
+                <span class="pimg-emoji">🍂</span>
+              </div>
+              <div class="p-label">caught in the cozy🍵</div>
+            </div>
+          </div>
+          <div class="sticky s-peach r-p2" style="margin-top:15px;">
+            <div class="pin"></div>
+            <p>Found the coziest corner, ordered a favorite drink, and just soaked in the warm, peaceful vibes. ☕🤎</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="fold"></div>
+    </div>
+
+    <!-- CHAPTER 03 -->
+    <div class="page tex-lined" id="pg-3" data-page="3" style="background-color:#fef0f8;">
+      <span class="fd" style="top:5%;left:7%;animation-delay:.3s;">💜</span>
+      <span class="fd" style="top:5%;right:8%;animation-delay:1s;">🌙</span>
+      <span class="fd" style="bottom:10%;left:5%;animation-delay:.5s;">⭐</span>
+      <span class="fd" style="bottom:10%;right:6%;animation-delay:1.2s;">🔮</span>
+      <span class="fd" style="top:50%;left:2%;font-size:1.2rem;animation-delay:.7s;">✨</span>
+
+      <svg class="sq" style="top:8%;left:17%;width:72px;" viewBox="0 0 80 20"><path d="M0,10 Q20,0 40,10 Q60,20 80,10" fill="none" stroke="#B8A9D9" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <svg class="sq" style="bottom:11%;right:15%;width:46px;transform:rotate(-11deg)" viewBox="0 0 40 40"><polygon points="20,2 24,14 38,14 27,22 31,36 20,28 9,36 13,22 2,14 16,14" fill="none" stroke="#F5D76E" stroke-width="2"/></svg>
+
+      <div class="wt wt-lav"    style="top:0;left:100px;width:150px;transform:rotate(-.5deg);"></div>
+      <div class="wt wt-yellow" style="bottom:0;right:70px;width:120px;transform:rotate(.8deg);"></div>
+
+      <div class="ph reveal"><span>Chapter 03 🌙</span></div>
+
+      <div class="cards-grid">
+        <!-- Card 5 -->
+        <div class="cs-pair r-n3 reveal">
+          <div class="card">
+            <div class="ribbon lav">my vibe 🌙</div>
+            <div class="p-washi" style="background:rgba(184,169,217,.6);"></div>
+            <div class="polaroid">
+              <div class="pimg pimg-5" style="--photo: url('./IMG_4275.png');">
+                <span class="pimg-emoji">🌠</span>
+              </div>
+              <div class="p-label">Pure sunshine in purple 🌟</div>
+            </div>
+          </div>
+          <div class="sticky s-lav r-p2" style="margin-top:28px;">
+            <div class="pin"></div>
+            <p>A little bit of coffee, a slice of cake, and a whole lot of reasons to smile. Memory unlocked! 💜☕</p>
+          </div>
+        </div>
+
+        <!-- Card 6 & Notebook Stack -->
+        <div style="display:flex;flex-direction:column;gap:28px;align-items:center;" class="reveal">
+          <div class="cs-pair left r-p4">
+            <div class="card">
+              <div class="p-washi" style="background:rgba(250,167,241,.6);"></div>
+              <div class="polaroid">
+                <div class="pimg pimg-6" style="--photo: url('./6.png');">
+                  <span class="pimg-emoji">🎆</span>
+                </div>
+                <div class="p-label">elegance in black 🖤</div>
+              </div>
+            </div>
+            <div class="sticky s-pink r-n3" style="margin-top:15px;">
+              <div class="pin"></div>
+              <p>Stunning portrait under the open sky. Just a moment frozen in time looking absolutely flawless✨.</p>
+            </div>
+          </div>
+
+          <div class="ruled r-n1" style="max-width:260px;padding-left:42px;">
+            <strong>Things I like about her:</strong><br>
+            ✦ her overthinking mind 💭<br>
+            ✦ how she always find beauty<br>
+            ✦ this scrapbook — lol 🌟
+          </div>
+        </div>
+      </div>
+
+      <div class="fold"></div>
+    </div>
+
+    <!-- ENDING PAGE -->
+    <div class="page tex-plain" id="pg-end" data-page="4">
+      <span class="hf" style="left:20%;bottom:20%;animation-delay:0s;">❤️</span>
+      <span class="hf" style="left:40%;bottom:15%;animation-delay:1s;">💛</span>
+      <span class="hf" style="left:62%;bottom:20%;animation-delay:2s;">💚</span>
+      <span class="hf" style="left:76%;bottom:25%;animation-delay:.5s;">💜</span>
+      <span class="hf" style="left:9%;bottom:30%;animation-delay:1.5s;">🩷</span>
+      <span class="hf" style="left:86%;bottom:18%;animation-delay:2.5s;">💙</span>
+
+      <span class="fd" style="top:5%;left:6%;font-size:2.2rem;animation-delay:0s;">🎀</span>
+      <span class="fd" style="top:5%;right:7%;font-size:2.2rem;animation-delay:.5s;">🌸</span>
+      <span class="fd" style="bottom:10%;left:5%;font-size:2rem;animation-delay:1s;">✨</span>
+      <span class="fd" style="bottom:10%;right:6%;font-size:2rem;animation-delay:.3s;">💫</span>
+
+      <svg class="sq" style="top:14%;left:14%;width:92px;opacity:.3" viewBox="0 0 80 20"><path d="M0,10 Q20,0 40,10 Q60,20 80,10" fill="none" stroke="#E8A598" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <svg class="sq" style="bottom:18%;right:13%;width:92px;opacity:.3;transform:rotate(-5deg)" viewBox="0 0 80 20"><path d="M0,10 Q20,0 40,10 Q60,20 80,10" fill="none" stroke="#B8A9D9" stroke-width="2.5" stroke-linecap="round"/></svg>
+
+      <div class="wt wt-rose"   style="top:0;left:70px;width:160px;opacity:.45;"></div>
+      <div class="wt wt-sage"   style="top:0;right:80px;width:120px;opacity:.45;transform:rotate(.5deg);"></div>
+      <div class="wt wt-yellow" style="bottom:0;left:50px;width:100px;opacity:.4;"></div>
+      <div class="wt wt-lav"    style="bottom:0;right:60px;width:130px;opacity:.4;transform:rotate(-.5deg);"></div>
+
+      <div class="end-wrap reveal">
+        <div class="envelope"></div>
+        <div class="end-hearts">❤️🧡💛💚💙💜</div>
+        <div class="end-title">That's a wrap…<br>on this chapter at least 🌟</div>
+        <div class="end-msg">Every page in here is a piece of her story — the messy, beautiful, real kind. I made this for Maryam, and that felt really good. Here's to more adventures, more photos, and more pages to fill. 🌸✨</div>
+        <div class="end-sig">May Allah bless her with peace, health, and strength; grant her goodness in her life and the next. آمين</div>
+        <div style="font-family:'Caveat',cursive;font-size:1.1rem;color:var(--sage);letter-spacing:1px;">✦ ✦ ✦ talia ✦ ✦ ✦</div>
+      </div>
+
+      <div id="confetti-box" style="position:absolute;inset:0;pointer-events:none;overflow:hidden;"></div>
+    </div>
+
+  </div>
+
+  <!-- Link to External Script -->
+  <script src="script.js"></script>
+</body>
+</html>
